@@ -1,0 +1,1 @@
+The yoto endpoint uses a HTTP based API to authenticate, followed by MQTT for commands and additional data.  
